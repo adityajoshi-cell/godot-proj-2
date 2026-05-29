@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://dqf0lc5wmasd"]
+
+[ext_resource type="PackedScene" uid="uid://cbm5nc7niitq1" path="res://player.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://5vds57ijxfsf" path="res://platform.tscn" id="2_0xm2m"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_ig7tw"]
+distance = -555.0
+
+[node name="Main" type="Node2D" unique_id=1073687134]
+
+[node name="Player" parent="." unique_id=1862505800 instance=ExtResource("1_ig7tw")]
+position = Vector2(183, 494)
+
+[node name="ground" type="StaticBody2D" parent="." unique_id=894711184]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ground" unique_id=165479026]
+position = Vector2(4, 97)
+shape = SubResource("WorldBoundaryShape2D_ig7tw")
+
+[node name="platform" parent="." unique_id=235807236 instance=ExtResource("2_0xm2m")]
+position = Vector2(387, 519)
+
+[node name="ColorRect2" type="ColorRect" parent="platform" unique_id=99872937]
+offset_left = -3832.0
+offset_top = -920.0
+offset_right = -3324.0
+offset_bottom = -656.0
+color = Color(0.039215688, 0.5137255, 1, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="platform/ColorRect2" unique_id=1925358144]
+layout_mode = 0
+offset_left = -1167.0
+offset_top = -796.0
+offset_right = -659.0
+offset_bottom = -532.0
+color = Color(0.039215688, 0.5137255, 1, 1)
+
+[node name="platform" parent="platform" unique_id=590342301 instance=ExtResource("2_0xm2m")]
+position = Vector2(518, 522)
+
+[node name="ColorRect2" type="ColorRect" parent="platform/platform" unique_id=516382625]
+offset_left = -4430.0
+offset_top = -1997.0
+offset_right = -3922.0
+offset_bottom = -1733.0
+color = Color(0.039215688, 0.5137255, 1, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="platform/platform/ColorRect2" unique_id=741375953]
+layout_mode = 0
+offset_left = -1167.0
+offset_top = -796.0
+offset_right = -659.0
+offset_bottom = -532.0
+color = Color(0.039215688, 0.5137255, 1, 1)
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1164675626]
+offset_left = -196.0
+offset_top = 1104.0
+offset_right = 961.0
+offset_bottom = 1765.0
+color = Color(0.039215688, 0.5137255, 1, 1)
